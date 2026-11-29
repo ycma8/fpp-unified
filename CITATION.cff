@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use FPP in your research, please cite the paper."
+type: software
+title: "FPP: Full-History Patch Policy"
+authors:
+  - family-names: Ma
+    given-names: Yuchi
+license: MIT
+url: "https://github.com/ycma8/fpp-unified"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Ma
+      given-names: Yuchi
+  title: "A Shared Patch-History Architecture for Robot Memory and In-Context Imitation"
+  year: 2026
+  notes: "Preprint"
+  url: "https://github.com/ycma8/fpp-unified/blob/main/docs/paper.pdf"

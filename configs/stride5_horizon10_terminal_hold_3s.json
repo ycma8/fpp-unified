@@ -1,0 +1,53 @@
+{
+  "steps": 20000,
+  "effective_batch": 8,
+  "history_stride": 5,
+  "sequence_capacity": 148,
+  "horizon": 10,
+  "execution_horizon": 5,
+  "visual_dim": 512,
+  "visual_layers": 6,
+  "visual_heads": 8,
+  "decoder_dim": 512,
+  "decoder_layers": 8,
+  "decoder_heads": 8,
+  "ffn_ratio": 4,
+  "learning_rate": 0.0001,
+  "warmup_steps": 500,
+  "lr_floor": 0.1,
+  "adam_betas": [
+    0.9,
+    0.95
+  ],
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "ema_decay": 0.999,
+  "ema_start": 0,
+  "precision": "bfloat16",
+  "attention_backend": "flex",
+  "image_microbatch": 16,
+  "action_microbatch": 32,
+  "microbatch_token_budget": 27000,
+  "max_microbatch": 4,
+  "checkpoint_token_threshold": 8000,
+  "target_supervision": "all sampled observations with 60 extra terminal hold control steps",
+  "append_eoe": false,
+  "seed": 42,
+  "extra_terminal_hold_steps": 60,
+  "inference_hold_control_steps": 60,
+  "hold_arm_tolerance": 0.02,
+  "hold_gripper_threshold": 0.8,
+  "terminal_hold_statistics": {
+    "training_manifest_sha256": "193f0c045d67423b5c156bf1b5d92313a818d89c34a284dc4f5e398c4efa9c2f",
+    "train_episodes": 861,
+    "control_hz": 20,
+    "longest_intermediate_hold_steps": 41,
+    "longest_intermediate_hold_episode": {
+      "task": 7,
+      "episode": "demo_8",
+      "start_control_step": 268
+    },
+    "original_terminal_hold_steps_min": 20,
+    "original_terminal_hold_steps_max": 20
+  }
+}

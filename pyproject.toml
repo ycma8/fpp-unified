@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpp-unified"
+version = "0.2.0"
+description = "Shared online RGB training for FPP Mem and demonstration ICL"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5", "timm>=1.0.28", "numpy>=1.24", "h5py>=3.9", "filelock>=3.12"]
+
+[tool.setuptools.packages.find]
+include = ["fpp*", "fpp_libero_mem*", "fpp_libero_gen*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]

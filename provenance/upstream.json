@@ -1,0 +1,10 @@
+{
+  "mem": {
+    "url": "https://github.com/ycma8/fpp-libero-mem",
+    "commit": "504281d58219015ec4c98c747e03d6b693c72649"
+  },
+  "icl": {
+    "url": "https://github.com/ycma8/fpp-libero-gen-icl",
+    "commit": "3495894463b8c19c241962234ede63d0991a47e4"
+  }
+}
